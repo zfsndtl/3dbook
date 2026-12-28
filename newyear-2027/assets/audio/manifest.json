@@ -1,0 +1,24 @@
+{
+  "engine": "edge-tts",
+  "voice": "zh-CN-XiaoyiNeural",
+  "pages": [
+    {
+      "page": 1,
+      "file": "./assets/audio/page01.mp3",
+      "durationSec": 18.0,
+      "paraStartsSec": [0.0, 5.8, 12.5]
+    },
+    {
+      "page": 2,
+      "file": "./assets/audio/page02.mp3",
+      "durationSec": 17.0,
+      "paraStartsSec": [0.0, 5.5, 11.5]
+    },
+    {
+      "page": 3,
+      "file": "./assets/audio/page03.mp3",
+      "durationSec": 16.0,
+      "paraStartsSec": [0.0, 4.5, 10.0]
+    }
+  ]
+}

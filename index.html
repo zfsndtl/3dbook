@@ -1,0 +1,91 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>3D 立体绘本工坊</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;min-height:100vh;background:linear-gradient(180deg,#3a2416 0%,#5c3a28 40%,#3a2416 100%);font-family:"Songti SC","STSong","Noto Serif SC","PingFang SC",Georgia,serif;color:#e8d9c0;overflow-x:hidden}
+.wrapper{max-width:960px;margin:0 auto;padding:40px 20px 60px}
+.header{text-align:center;margin-bottom:44px}
+.header .seal{display:inline-block;width:56px;height:56px;border-radius:12px;background:#b63b2a;color:#fbf3e4;font-size:30px;font-weight:700;line-height:56px;box-shadow:0 6px 20px rgba(0,0,0,.35),inset 0 0 0 2px rgba(255,236,210,.5);margin-bottom:16px}
+.header h1{font-size:34px;font-weight:700;letter-spacing:.08em;color:#f5e6cc;text-shadow:0 2px 8px rgba(0,0,0,.4)}
+.header p{font-size:15px;color:#c4a980;margin-top:8px;letter-spacing:.04em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.card{position:relative;border-radius:18px;overflow:hidden;cursor:pointer;transition:transform .28s,box-shadow .28s;text-decoration:none;display:block;box-shadow:0 8px 28px rgba(0,0,0,.35)}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 42px rgba(0,0,0,.5)}
+.card-bg{width:100%;aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.card-bg-inner{position:absolute;inset:0;opacity:.7}
+.card-icon{position:relative;z-index:1;font-size:56px;filter:drop-shadow(0 4px 8px rgba(0,0,0,.4))}
+.card-body{padding:16px 18px 18px;background:linear-gradient(180deg,rgba(249,241,224,.96),rgba(240,228,204,.96));color:#352115}
+.card-body h2{font-size:18px;font-weight:700;letter-spacing:.05em}
+.card-body .sub{font-size:13px;color:#7a5c3e;margin-top:4px;line-height:1.5}
+.card-body .tag{display:inline-block;margin-top:8px;padding:3px 10px;border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.04em}
+
+.c1 .card-bg{background:linear-gradient(135deg,#18373b,#2a5a5f)}.c1 .tag{background:rgba(100,180,170,.25);color:#1a5055}
+.c2 .card-bg{background:linear-gradient(135deg,#5a1a2a,#8b2c3e)}.c2 .tag{background:rgba(200,120,130,.25);color:#6b2c38}
+.c3 .card-bg{background:linear-gradient(135deg,#3a1a10,#5c3020)}.c3 .tag{background:rgba(200,150,100,.25);color:#5c3820}
+
+.footer{text-align:center;margin-top:40px;font-size:13px;color:#8a6c52}
+.footer span{color:#c79d4b}
+@media(max-width:600px){.wrapper{padding:24px 14px 40px}.header h1{font-size:26px}.grid{gap:16px}}
+</style></head><body>
+<div class="wrapper">
+<div class="header">
+<div class="seal">书</div>
+<h1>3D 立体绘本工坊</h1>
+<p>纸艺手作 · 有声共读 · 童趣新年</p>
+</div>
+<div class="grid">
+
+<a class="card c1" href="./mengmu-trial/index.html">
+<div class="card-bg">
+<div class="card-bg-inner" style="background:radial-gradient(circle at 30% 40%,rgba(255,255,250,.15),transparent 60%)"></div>
+<div class="card-icon">🏠</div>
+</div>
+<div class="card-body">
+<h2>孟母三迁</h2>
+<div class="sub">经典成语故事 3D 立体绘本 — 温暖的水彩卡纸风，13 页完整故事</div>
+<span class="tag">成语故事 · 亲子共读</span>
+</div>
+</a>
+
+<a class="card c2" href="./christmas-storybook/index.html">
+<div class="card-bg">
+<div class="card-bg-inner" style="background:radial-gradient(circle at 60% 50%,rgba(255,250,240,.15),transparent 60%)"></div>
+<div class="card-icon">🎄</div>
+</div>
+<div class="card-body">
+<h2>圣诞贺卡</h2>
+<div class="sub">Merry Christmas！暖冬立体贺卡，圣诞树、雪花与你共度佳节</div>
+<span class="tag">圣诞 · 冬日童话</span>
+</div>
+</a>
+
+<a class="card c3" href="./newyear-2027/index.html">
+<div class="card-bg">
+<div class="card-bg-inner" style="background:radial-gradient(circle at 40% 45%,rgba(255,240,200,.18),transparent 65%)"></div>
+<div class="card-icon">🧧</div>
+</div>
+<div class="card-body">
+<h2>元旦贺卡</h2>
+<div class="sub">告别 2026，迎接 2027 — 三页可翻页立体有声绘本，团圆灯笼贺新年</div>
+<span class="tag">元旦 · 贺岁迎春</span>
+</div>
+</a>
+
+</div>
+<div class="footer">用 <span>♥</span> 与纸艺手艺制作 · 每一页都是微缩舞台</div>
+</div>
+
+<script>
+// 点击卡片在新标签打开（让各子项目独立运行）
+document.querySelectorAll('.card').forEach(card=>{
+  card.addEventListener('click',function(e){
+    e.preventDefault();
+    e.stopPropagation();
+    window.open(this.href,'_blank');
+    return false;
+  });
+  // 中键可直接打开
+});
+</script>
+</body></html>
